@@ -1,0 +1,14 @@
+{
+  "name": "baja-perkasa",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "keep_vars": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "baja-perkasa-cms",
+      "database_id": "28ba730b-8f17-4e3f-8ea1-94ac152e619c"
+    }
+  ]
+}
